@@ -31,7 +31,7 @@ You can then change those JSON files as you please.
 When extracting BDATs, you might realise that most (if not all) names don't make much sense. This is because in Xenoblade 3, table and column names are hashed.  
 This tool allows you to pass a list of names that can be used to convert the names back to what they were. Simply create a text file with each name on a separate line, and pass it to the other commands as `--hashes path/to/hashes.txt`.
 
-For a good list of names, you can copy column B of [this spreadsheet](https://docs.google.com/spreadsheets/d/1PpnIHqj9SU0tHYDf57Fse-OykrjvSPWM6PbsfQFghYw/view#gid=2140934882).
+For a good list of names, you can copy column B of [this spreadsheet](https://xenobladedata.github.io/xb3_hashes.csv).
 
 ## Converting back to BDAT
 Once you're satisfied with your JSON edits, you can convert the files back to BDAT:
