@@ -8,7 +8,9 @@ This is a guide covering how to manually edit BDAT files using the toolset deriv
 ## Downloading the latest release
 Getting the latest release of the toolset is strongly recommended. You can find it here:
 * [Windows x86 (64-bit) bdat-toolset](https://nightly.link/RoccoDev/bdat-rs/workflows/ci/master/bdat-toolset-win64.exe.zip)
-* [Linux x86 (64-bit) bdat-toolset](https://nightly.link/RoccoDev/bdat-rs/workflows/ci/master/bdat-toolset-linux-x86_64.zip)
+* For generic x86 (64-bit) GNU/Linux:
+    * glibc, dynamically linked: [Linux x86 (64-bit) bdat-toolset (glibc)](https://nightly.link/RoccoDev/bdat-rs/workflows/ci/master/bdat-toolset-linux-x86_64-glibc.zip)
+    * musl, statically linked: [Linux x86 (64-bit) bdat-toolset (musl)](https://nightly.link/RoccoDev/bdat-rs/workflows/ci/master/bdat-toolset-linux-x86_64-musl.zip)
 
 In either case, extract the zip archive and move the executable to your preferred location. This is a command-line tool, so you should also open a terminal application to execute it.
 
