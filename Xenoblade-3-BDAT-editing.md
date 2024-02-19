@@ -6,13 +6,9 @@ This is a guide covering how to manually edit BDAT files using the toolset deriv
 * A Unicode-friendly text editor (e.g. [Notepad++](https://notepad-plus-plus.org/) on Windows)
 
 ## Downloading the latest release
-Getting the latest release of the toolset is strongly recommended. You can find it here:
-* [Windows x86 (64-bit) bdat-toolset](https://nightly.link/RoccoDev/bdat-rs/workflows/ci/master/bdat-toolset-win64.exe.zip)
-* For generic x86 (64-bit) GNU/Linux:
-    * glibc, dynamically linked: [Linux x86 (64-bit) bdat-toolset (glibc)](https://nightly.link/RoccoDev/bdat-rs/workflows/ci/master/bdat-toolset-linux-x86_64-glibc.zip)
-    * musl, statically linked: [Linux x86 (64-bit) bdat-toolset (musl)](https://nightly.link/RoccoDev/bdat-rs/workflows/ci/master/bdat-toolset-linux-x86_64-musl.zip)
+Getting the latest release of the toolset is strongly recommended. You can find it [here](https://github.com/RoccoDev/bdat-rs/releases/latest).
 
-In either case, extract the zip archive and move the executable to your preferred location. This is a command-line tool, so you should also open a terminal application to execute it.
+Extract the zip archive and move the executable to your preferred location. This is a command-line tool, so you should also open a terminal application to execute it.
 
 **Note:** To update the toolset, replacing the executable will be enough most of the time. If you encounter any issues converting back to BDAT, try extracting the files again with the new version.
 
